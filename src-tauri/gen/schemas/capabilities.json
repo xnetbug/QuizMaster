@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Host and audience permissions","local":true,"windows":["main","display"],"permissions":["core:default","dialog:default"]},"display-drag":{"identifier":"display-drag","description":"Allow the audience window to be moved","local":true,"windows":["display"],"permissions":["core:window:allow-start-dragging"]}}

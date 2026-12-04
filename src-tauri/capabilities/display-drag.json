@@ -1,0 +1,1 @@
+{"identifier":"display-drag","description":"Allow the audience window to be moved","windows":["display"],"permissions":["core:window:allow-start-dragging"]}

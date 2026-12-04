@@ -1,0 +1,33 @@
+{
+  "rounds": [
+    {
+      "description": "Let’s get started.",
+      "number": 1,
+      "questions": [
+        {
+          "audio_path": "",
+          "correct_answer": "0",
+          "image_path": "",
+          "items": [
+            "",
+            "",
+            ""
+          ],
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "points": 1,
+          "prompt": "",
+          "question_type": "multiple_choice"
+        }
+      ],
+      "title": "General Knowledge"
+    }
+  ],
+  "subtitle": "Good company. Great questions.",
+  "teams": [],
+  "title": "The Quiz Night"
+}
